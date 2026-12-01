@@ -10,6 +10,7 @@ import React from 'react';
 import { Composition } from 'remotion';
 import { registerRoot } from 'remotion';
 import { OoneFilm, filmMetadata } from './OoneFilm';
+import { S06Study, STUDY_METADATA } from './S06Study';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -21,6 +22,14 @@ export const RemotionRoot: React.FC = () => {
         fps={filmMetadata.fps}
         width={filmMetadata.width}
         height={filmMetadata.height}
+      />
+      <Composition
+        id={STUDY_METADATA.id}
+        component={S06Study}
+        durationInFrames={STUDY_METADATA.frames}
+        fps={STUDY_METADATA.fps}
+        width={STUDY_METADATA.width}
+        height={STUDY_METADATA.height}
       />
     </>
   );

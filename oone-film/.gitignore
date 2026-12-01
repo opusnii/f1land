@@ -3,3 +3,4 @@
 .claude/
 agent/
 node_modules/
+out/
