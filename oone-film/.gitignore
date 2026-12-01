@@ -1,0 +1,6 @@
+# Skill/agent working dirs inside the film folder are local conveniences.
+# The canonical committed copy of the Cinetic skill lives in .agents/skills/cinetic.
+.claude/
+agent/
+node_modules/
+out/

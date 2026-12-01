@@ -1,0 +1,19 @@
+[
+  { "id": "S06-01-PRESENT-LIFT", "frame": 242, "label": "P13 — the presented sheet rises into his hand", "sound": "tick" },
+  { "id": "S06-02-PUSH-IN", "frame": 256, "label": "P14 — camera push-in on the table begins", "sound": "whoosh-soft" },
+  { "id": "S06-03-UNFURL-END", "frame": 268, "label": "P14 — document reaches full length", "sound": "slide" },
+  { "id": "S06-04-STAMP-SLAM", "frame": 278, "label": "P15 — stamp contacts the paper (accel slam)", "sound": "thud" },
+  { "id": "S06-05-VERDICT-POP", "frame": 278, "label": "P15 — TOO LONG. label pops on impact", "sound": "stamp-ink" },
+  { "id": "S06-06-FOLD-1", "frame": 287, "label": "P16 — accordion fold 1 snaps", "sound": "click" },
+  { "id": "S06-07-FOLD-2", "frame": 289, "label": "P16 — accordion fold 2 snaps", "sound": "click" },
+  { "id": "S06-08-FOLD-3", "frame": 291, "label": "P16 — accordion fold 3 snaps", "sound": "click" },
+  { "id": "S06-09-FOLD-4", "frame": 293, "label": "P16 — accordion fold 4 snaps", "sound": "click" },
+  { "id": "S06-10-FOLD-5", "frame": 295, "label": "P16 — accordion fold 5 snaps", "sound": "click" },
+  { "id": "S06-11-FOLD-6", "frame": 297, "label": "P16 — accordion fold 6 snaps", "sound": "click" },
+  { "id": "S06-12-LIFTOFF", "frame": 302, "label": "P17 — ribbons lift off the folded stack", "sound": "whoosh" },
+  { "id": "S06-13-GUST", "frame": 312, "label": "P17 — peak paper-flow density", "sound": "whoosh-soft" },
+  { "id": "S06-14-SHEETS-IN", "frame": 320, "label": "P18 — giant folded sheets slide in", "sound": "paper-drag" },
+  { "id": "S06-15-CLAMP", "frame": 332, "label": "P18 — sheets clamp around his face", "sound": "thud-heavy" },
+  { "id": "S06-16-MONOLITH-RISE", "frame": 341, "label": "P19 — the paper monolith starts rising", "sound": "rumble" },
+  { "id": "S06-17-PHONE-POP", "frame": 353, "label": "P19 — the phone pops up in the crowd", "sound": "pop" }
+]
