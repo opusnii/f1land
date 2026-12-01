@@ -127,7 +127,7 @@ const P27: React.FC<{ f: number }> = ({ f }) => (
   <MacroUI text="H" send="gray" fingerY={1920 - 560 + 60 * ease.out(Math.min(1, f / 8))} />
 );
 
-const P28: React.FC<{ f: number }> = ({ f }) => (
+const P28: React.FC<{ f: number }> = () => (
   <MacroUI text="Hi!" send="yellow" fingerY={1920 - 480} />
 );
 

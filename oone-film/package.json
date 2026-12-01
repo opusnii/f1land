@@ -9,7 +9,8 @@
     "smoke:cinetic": "tsc scripts/cinetic-smoke.ts --outDir .tmp/smoke --module commonjs --target es2020 --moduleResolution node --esModuleInterop --skipLibCheck && node .tmp/smoke/scripts/cinetic-smoke.js",
     "test": "npm run validate:mapping && npm run smoke:cinetic",
     "render": "remotion render src/index.tsx OoneFilm out/oone-film.mp4",
-    "studio": "remotion studio src/index.tsx"
+    "studio": "remotion studio src/index.tsx",
+    "lint": "eslint src"
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.2.5",
@@ -19,7 +20,10 @@
     "remotion": "4.0.545"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/react": "19.3.0",
-    "typescript": "5.9.3"
+    "eslint": "^10.16.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.74.0"
   }
 }
