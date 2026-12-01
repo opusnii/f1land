@@ -1,0 +1,25 @@
+{
+  "name": "oone-film",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OONE 'Harder Than Parking' — 24s motion design film (Remotion 4, self-contained)",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "validate:mapping": "node scripts/validate-mapping.mjs",
+    "smoke:cinetic": "tsc scripts/cinetic-smoke.ts --outDir .tmp/smoke --module commonjs --target es2020 --moduleResolution node --esModuleInterop --skipLibCheck && node .tmp/smoke/scripts/cinetic-smoke.js",
+    "test": "npm run validate:mapping && npm run smoke:cinetic",
+    "render": "remotion render src/index.tsx OoneFilm out/oone-film.mp4",
+    "studio": "remotion studio src/index.tsx"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.2.5",
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
