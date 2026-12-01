@@ -18,18 +18,13 @@ export const S02: React.FC = () => {
   return (
     <Stage bg={C.road}>
       {/* the parked scene continues below */}
-      <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', left: 0, top: 0 }}>
-        <rect x={760} y={-40} width={360} height={2000} fill={C.sidewalk} />
-        <g transform="translate(0 240) scale(0.9)">
-          <ParkingBracket x={790} y={430} w={210} h={430} rot={-6} />
-          <CarTop x={130} y={1150} angle={-16} color="dark" />
-          <CarTop x={790} y={980} angle={4} color="dark" />
-          <CarTop x={782} y={452} angle={-2} color="white" />
-        </g>
-      </svg>
+      <ParkingBracket x={711} y={627} w={210} h={430} rot={-6} />
+      <CarTop x={47} y={1275} angle={-16} color="dark" />
+      <CarTop x={711} y={1122} angle={4} color="dark" />
+      <CarTop x={704} y={647} angle={-2} color="white" />
       {/* yellow slab + headline */}
       <div style={{ position: 'absolute', left: 0, top: offset, width: 1080, height: 880, background: C.yellow }}>
-        <Headline text="EASY." size={430} fill={C.black} x={0} y={280} align="center" />
+        <Headline text="EASY." size={320} fill={C.black} x={0} y={270} align="center" />
         <div style={{ position: 'absolute', left: 0, bottom: 0, width: 1080, height: 16, background: C.black }} />
       </div>
     </Stage>

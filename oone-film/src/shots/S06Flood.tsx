@@ -101,8 +101,8 @@ const P15: React.FC<{ f: number }> = ({ f }) => {
       )}
       <Stamp x={330} y={430 + 420 * press} scale={1.35} />
       {/* verdict label */}
-      <div style={{ position: 'absolute', left: 150, top: 1180, width: 780, padding: '40px 0', background: C.white, border: `10px solid ${C.black}`, transform: `rotate(-3deg) scale(${hit ? 1.06 : 1})` }}>
-        <Headline text="TOO LONG." size={140} fill={C.black} x={0} y={0} align="center" />
+      <div style={{ position: 'absolute', left: 80, top: 1180, width: 920, padding: '40px 0', background: C.white, border: `10px solid ${C.black}`, transform: `rotate(-3deg) scale(${hit ? 1.06 : 1})` }}>
+        <Headline text="TOO LONG." size={115} fill={C.black} x={0} y={0} align="center" />
       </div>
       {f > 2 && (
         <div style={{ position: 'absolute', left: 250, top: 30, transform: `scale(${0.6 + 0.1 * Math.min(1, f / 6)})` }}>

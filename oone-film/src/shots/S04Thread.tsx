@@ -29,7 +29,7 @@ const P10: React.FC<{ f: number }> = ({ f }) => {
   return (
     <Stage bg={C.ink}>
       <div style={{ position: 'absolute', left: 0, top: (1 - t) * -900, width: 1080, height: 980, background: C.yellow }}>
-        <Headline text={'SAYING\nHI?'} size={300} fill={C.black} x={0} y={140} align="center" />
+        <Headline text={'SAYING\nHI?'} size={225} fill={C.black} x={0} y={170} align="center" />
       </div>
       <div style={{ position: 'absolute', left: 80, top: 620 }}>
         <Man scale={1.05} mood="content" phone={false} />
