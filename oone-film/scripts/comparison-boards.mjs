@@ -48,7 +48,7 @@ outDir = payload['outDir']
 
 CELL_W = sheets[0].width / 4.0
 CELL_H = sheets[0].height / 3.0
-ROW_H, COL_W = 400, 300   # board cell sizes
+ROW_H, COL_W = 640, 360   # board cell sizes (board width 762 ≥ 720 QA minimum)
 PAD = 14
 
 def sheet_cell(panel_id):
@@ -81,7 +81,7 @@ for shot, ps in sorted(shots.items()):
     for p in ps:
         mid = (p['from'] + p['to']) / 2.0 / 30.0
         left = sheet_cell(p['panel'])
-        right = render_frame(mid, COL_W - PAD, ROW_H - PAD)
+        right = render_frame(mid, COL_W - PAD, round((COL_W - PAD) * 16 / 9))
         board.paste(left, (PAD, y))
         board.paste(right, (COL_W + PAD * 2, y))
         d.text((COL_W + PAD * 2, y + ROW_H - 26), f"{p['panel']}  frame {p['from']}–{p['to']}  (mid {mid:.2f}s)", fill='#AAAAAA')
