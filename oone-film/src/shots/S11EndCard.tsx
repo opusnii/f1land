@@ -26,25 +26,28 @@ export const S11: React.FC = () => {
           transformOrigin: '50% 46%',
         }}
       >
-        {/* logo mark */}
-        <div style={{ position: 'absolute', left: 375, top: 330, transform: `scale(${inT}) rotate(${(1 - inT) * -12}deg)` }}>
-          <OoneMark size={330} color={C.black} holeColor={C.yellow} />
+        {/* logo mark + wordmark, centered (source P33–P36) */}
+        <div style={{ position: 'absolute', left: 0, top: 260, width: 1080, textAlign: 'center', transform: `scale(${inT}) rotate(${(1 - inT) * -12}deg)` }}>
+          <div style={{ display: 'inline-block' }}>
+            <OoneMark size={340} color={C.black} holeColor={C.yellow} />
+            <div style={{ fontFamily: "'Montserrat', sans-serif", fontWeight: 800, fontSize: 120, letterSpacing: 6, color: C.black, marginTop: 10 }}>OONE</div>
+          </div>
         </div>
-        {/* tagline line 1 */}
-        <div style={{ position: 'absolute', left: 0, top: 790, transform: `translateY(${(1 - inT) * 60}px)`, opacity: inT }}>
-          <Headline text="ЕСТЬ С КЕМ." size={128} fill={C.black} x={0} y={0} align="center" />
+        {/* tagline line 1 — left-aligned per source */}
+        <div style={{ position: 'absolute', left: 0, top: 900, transform: `translateY(${(1 - inT) * 60}px)`, opacity: inT }}>
+          <Headline text="ЕСТЬ С КЕМ." size={120} fill={C.black} x={70} y={0} align="left" />
         </div>
-        {/* tagline line 2 */}
-        <div style={{ position: 'absolute', left: 0, top: 960, transform: `translateY(${(1 - line2) * 60}px)`, opacity: line2 }}>
-          <Headline text="ЕСТЬ О ЧЁМ." size={128} fill={C.black} x={0} y={0} align="center" />
+        {/* tagline line 2 — left-aligned per source */}
+        <div style={{ position: 'absolute', left: 0, top: 1050, transform: `translateY(${(1 - line2) * 60}px)`, opacity: line2 }}>
+          <Headline text="ЕСТЬ О ЧЁМ." size={120} fill={C.black} x={70} y={0} align="left" />
         </div>
         {/* CTA pill */}
         <div
           style={{
             position: 'absolute',
-            left: 140,
-            top: 1240,
-            padding: '34px 90px',
+            left: 70,
+            top: 1290,
+            padding: '34px 80px',
             borderRadius: 80,
             background: C.black,
             transform: `scale(${pill}) translateY(${(1 - pill) * 40}px)`,
@@ -60,7 +63,7 @@ export const S11: React.FC = () => {
               whiteSpace: 'nowrap',
             }}
           >
-            DOWNLOAD OONE
+            ↓ DOWNLOAD OONE
           </span>
         </div>
       </div>

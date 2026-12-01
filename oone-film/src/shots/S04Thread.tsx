@@ -28,8 +28,9 @@ const P10: React.FC<{ f: number }> = ({ f }) => {
   const t = ease.back(Math.min(1, f / 7));
   return (
     <Stage bg={C.ink}>
-      <div style={{ position: 'absolute', left: 0, top: (1 - t) * -900, width: 1080, height: 980, background: C.yellow }}>
-        <Headline text={'SAYING\nHI?'} size={225} fill={C.black} x={0} y={170} align="center" />
+      {/* white slab slams in; black type on white per source P10 */}
+      <div style={{ position: 'absolute', left: 0, top: (1 - t) * -900, width: 1080, height: 980, background: C.white }}>
+        <Headline text={'SAYING\nHI?'} size={225} fill={C.black} x={90} y={170} align="left" />
       </div>
       <div style={{ position: 'absolute', left: 80, top: 620 }}>
         <Man scale={1.05} mood="content" phone={false} />
@@ -43,7 +44,9 @@ const P11: React.FC<{ f: number }> = ({ f }) => {
   const curl = Math.min(1, Math.max(0, (f - 8) / 40));
   const look = settle(f, 0, 8);
   return (
-    <Stage bg={C.black}>
+    <Stage bg={C.ink}>
+      {/* yellow blob behind, per source P11 */}
+      <div style={{ position: 'absolute', left: 140, top: 320, width: 800, height: 800, borderRadius: 400, background: C.yellow }} />
       {/* close-up, looking up thoughtful */}
       <div
         style={{
@@ -56,20 +59,20 @@ const P11: React.FC<{ f: number }> = ({ f }) => {
       >
         <Man mood="doubt" />
       </div>
-      {/* page curl from top-right */}
+      {/* page curls away from top-right: white page over yellow */}
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', left: 0, top: 0 }}>
         <path
           d={`M1080 0 L${1080 - 1050 * curl} 0 Q${1080 - 830 * curl} ${300 * curl} ${1080 - 260 * curl} ${760 * curl} L1080 ${880 * curl} Z`}
           fill={C.white}
           stroke={C.black}
-          strokeWidth="0"
+          strokeWidth={curl > 0 ? 8 : 0}
         />
         <path
           d={`M${1080 - 1050 * curl} 0 Q${1080 - 830 * curl} ${300 * curl} ${1080 - 260 * curl} ${760 * curl} L1080 ${880 * curl} Z`}
           fill="none"
-          stroke={C.yellow}
-          strokeWidth={8 * (1 - curl) + 2}
-          opacity={0.9}
+          stroke={C.black}
+          strokeWidth={4}
+          opacity={0.7}
         />
       </svg>
       <InputBar y={1640} text="Hi!" caret send="gray" />
