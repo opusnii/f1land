@@ -8,6 +8,7 @@
     "validate:mapping": "node scripts/validate-mapping.mjs",
     "smoke:cinetic": "tsc scripts/cinetic-smoke.ts --outDir .tmp/smoke --module commonjs --target es2020 --moduleResolution node --esModuleInterop --skipLibCheck && node .tmp/smoke/scripts/cinetic-smoke.js",
     "test": "npm run validate:mapping && npm run smoke:cinetic",
+    "audio:generate": "node scripts/generate-audio.mjs",
     "audio:scratch:s06": "node scripts/scratch-s06-audio.mjs",
     "render": "remotion render src/index.tsx OoneFilm out/oone-film.mp4",
     "render:study": "remotion render src/index.tsx S06Study out/s06-motion-study.mp4",
