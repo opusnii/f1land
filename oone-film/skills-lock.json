@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "cinetic": {
+      "source": "Leonxlnx/cinetic",
+      "sourceType": "github",
+      "skillPath": "skills/cinetic/SKILL.md",
+      "computedHash": "963979ceacb2a4fb279260d16fab24a1bdb0ce76cbf67b2227bd1ddf2685ec5e"
+    }
+  }
+}
