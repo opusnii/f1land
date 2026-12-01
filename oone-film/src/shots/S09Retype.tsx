@@ -67,7 +67,8 @@ const MacroUI: React.FC<{
   send: 'gray' | 'yellow';
   fingerY: number;
   pressed?: number;
-}> = ({ text, send, fingerY, pressed }) => (
+  sendScale?: number;
+}> = ({ text, send, fingerY, pressed, sendScale = 1 }) => (
   <Stage bg={C.ink}>
     {/* yellow rounded shape at top */}
     <div style={{ position: 'absolute', left: -180, top: -320, width: 1440, height: 640, borderRadius: 320, background: C.yellow }} />
@@ -101,6 +102,7 @@ const MacroUI: React.FC<{
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
+            transform: `scale(${sendScale})`,
           }}
         >
           <svg width={80} height={80} viewBox="0 0 24 24">
@@ -153,15 +155,12 @@ const P27: React.FC<{ f: number }> = ({ f }) => {
 };
 
 const P28: React.FC<{ f: number }> = ({ f }) => {
-  // "i" completes at global 522, "!" at 525; the send pops yellow at 527.
+  // "i" completes at global 522, "!" at 525; the send pops yellow at 527
+  // (the pop scales the button, never the whole scene).
   const text = f >= 5 ? 'Hi!' : f >= 2 ? 'Hi' : 'H';
   const sendActive = f >= 7;
   const sendPop = sendActive ? springAt(f, 30, 7, springs.pop) : 1;
-  return (
-    <div style={{ transform: `scale(${sendPop})`, transformOrigin: '880px 710px' }}>
-      <MacroUI text={text} send={sendActive ? 'yellow' : 'gray'} fingerY={1920 - 480} />
-    </div>
-  );
+  return <MacroUI text={text} send={sendActive ? 'yellow' : 'gray'} fingerY={1920 - 480} sendScale={sendPop} />;
 };
 
 const P29: React.FC<{ f: number }> = ({ f }) => {
